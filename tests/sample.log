@@ -1,0 +1,25 @@
+Dec 14 10:00:03 kali sshd[1003]: Failed password for invalid user admin from 203.0.113.5 port 40003 ssh2
+Dec 14 10:00:06 kali sshd[1006]: Failed password for invalid user admin from 203.0.113.5 port 40006 ssh2
+Dec 14 10:00:09 kali sshd[1009]: Failed password for invalid user admin from 203.0.113.5 port 40009 ssh2
+Dec 14 10:00:12 kali sshd[1012]: Failed password for invalid user admin from 203.0.113.5 port 40012 ssh2
+Dec 14 10:00:15 kali sshd[1015]: Failed password for invalid user admin from 203.0.113.5 port 40015 ssh2
+Dec 14 10:00:18 kali sshd[1018]: Failed password for invalid user admin from 203.0.113.5 port 40018 ssh2
+Dec 14 10:00:21 kali sshd[1021]: Failed password for invalid user admin from 203.0.113.5 port 40021 ssh2
+Dec 14 10:00:24 kali sshd[1024]: Failed password for invalid user admin from 203.0.113.5 port 40024 ssh2
+Dec 14 10:00:26 kali sshd[1026]: Failed password for root from 198.51.100.23 port 41026 ssh2
+Dec 14 10:00:28 kali sshd[1028]: Failed password for root from 198.51.100.23 port 41028 ssh2
+Dec 14 10:00:30 kali sshd[1030]: Failed password for test from 198.51.100.23 port 41030 ssh2
+Dec 14 10:00:32 kali sshd[1032]: Failed password for oracle from 198.51.100.23 port 41032 ssh2
+Dec 14 10:00:34 kali sshd[1034]: Failed password for root from 198.51.100.23 port 41034 ssh2
+Dec 14 10:00:36 kali sshd[1036]: Failed password for pi from 198.51.100.23 port 41036 ssh2
+Dec 14 10:00:40 kali sshd[1040]: Failed password for kali from 192.0.2.10 port 42040 ssh2
+Dec 14 10:00:44 kali sshd[1044]: Failed password for kali from 192.0.2.10 port 42044 ssh2
+Dec 14 10:00:49 kali sshd[1049]: Accepted password for kali from 192.0.2.10 port 42999 ssh2
+Dec 14 10:00:54 kali sshd[1054]: Accepted publickey for kali from 192.0.2.11 port 43999 ssh2
+Dec 14 10:00:55 kali sshd[1055]: pam_unix(sshd:session): session opened for user kali
+[2026-12-16 19:16:05] DNS query from 192.168.140.146 for github.com. (HTTPS)
+[2026-12-16 19:16:05] DNS query from 192.168.140.146 for github.com. (A)
+[2026-12-16 19:16:05] DNS query from 192.168.140.146 for github.com. (AAAA)
+[2026-12-16 19:16:07] DNS query from 192.168.140.146 for collector.github.com. (HTTPS)
+[2026-12-16 19:16:07] DNS query from 192.168.140.146 for collector.github.com. (A)
+[2026-12-16 19:16:07] DNS query from 192.168.140.146 for collector.github.com. (AAAA)
