@@ -3,9 +3,9 @@
 A modular, menu-driven Python toolkit for authorized penetration testing and blue-team labs, run from a single entry point (`python3 toolkit.py`). It brings together reconnaissance, monitoring and cryptography tools, validates every input before use, logs its actions and can export results to JSON or CSV.
 
 Capstone project for **Python for Ethical Hackers (CBRS-2010)**.
-Author: [Your Name], [Student ID]
+Author: Duvalex Yemeli Mbabap
 
-> **For authorized, lab-only use.** Only test systems you own or have explicit permission to test. Do not scan, capture traffic from or attack institutional infrastructure, public systems or other students' environments.
+> **For authorized, environment-only use.** Only test systems you own or have explicit permission to test. Do not scan, capture traffic from or attack institutional infrastructure, public systems or other students' environments.
 
 ## Tools
 
@@ -38,7 +38,7 @@ Author: [Your Name], [Student ID]
 git clone https://github.com/duvalex01/PythonForEthicalHacking_Toolkit.git
 cd PythonForEthicalHacking_Toolkit
 
-# 2. Install Nmap
+# 2. Install Nmap (Skip this part if you already have Nmap installed)
 sudo apt update
 sudo apt install -y nmap
 
@@ -58,7 +58,7 @@ python3 toolkit.py
 The DNS Query Monitor needs root to capture packets. Start the toolkit with the virtual environment's own Python so that `sudo` can see the installed libraries:
 
 ```bash
-sudo venv/bin/python toolkit.py
+sudo venv/bin/python toolkit.py or sudo python3 toolkit.py
 ```
 
 Main menu:
