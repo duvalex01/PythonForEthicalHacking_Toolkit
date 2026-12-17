@@ -1,2 +1,11 @@
 *.enc
 dns.log
+__pycache__/
+*.pyc
+logs/
+exports/
+*.key
+*.enc
+dns.log
+venv/
+.venv/
